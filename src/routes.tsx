@@ -7,6 +7,7 @@ import Dashboard from './pages/Dashboard';
 import PublicLayout from './layouts/PublicLayout';
 import AuthenticatedLayout from './layouts/AuthenticatedLayout';
 import ProtectedRoute from './layouts/ProtectedRoute';
+import VerificationDataPage from './pages/VerificationDataPage';
 
 
 const routes: RouteDefinition[] = [
@@ -24,6 +25,16 @@ const routes: RouteDefinition[] = [
       <ProtectedRoute>
         <AuthenticatedLayout>
           <Dashboard />
+        </AuthenticatedLayout>
+      </ProtectedRoute>
+    ),
+  },
+  {
+    path: '/verification-data',
+    component: () => (
+      <ProtectedRoute>
+        <AuthenticatedLayout>
+          <VerificationDataPage />
         </AuthenticatedLayout>
       </ProtectedRoute>
     ),

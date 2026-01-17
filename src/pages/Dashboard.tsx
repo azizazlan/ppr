@@ -28,7 +28,7 @@ const Dashboard: Component = () => {
             <div class="flex flex-col sm:flex-row gap-3">
               {/* Primary action */}
               <button
-                onClick={() => navigate("/verification")}
+                onClick={() => navigate("/verification-data")}
                 class="inline-flex justify-center items-center
                        bg-blue-600 hover:bg-blue-700
                        text-white px-5 py-2 rounded-md text-sm font-medium
